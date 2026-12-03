@@ -41,3 +41,14 @@ https://github.com/psveswar/ShopNova-E-Commerce-Website..git
 
 Project Type:
 Front-End Development | Personal Portfolio Project
+
+Project Structure:
+ShopNova-E-Commerce-Website/
+│
+├── index.html
+├── README.md
+│
+└── screenshots/
+    ├── homepage.png
+    ├── products.png
+    └── shopping-cart.png
