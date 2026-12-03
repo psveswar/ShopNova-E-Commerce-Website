@@ -3,6 +3,7 @@ ShopNova – E-Commerce Website:
 A modern and responsive e-commerce storefront developed as a Front-End Development project.
 
 About the Project:
+
 ShopNova is an interactive online shopping website where users can explore products, search for items, filter products by category, sort products and manage their shopping cart.
 
 Technologies Used:
