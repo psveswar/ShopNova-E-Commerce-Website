@@ -61,4 +61,4 @@ Products Section:
 ![ShopNova Products](screenshots/product.png)
 
 Shopping Cart:
-![ShopNova Shopping Cart](screenshots/shopping cart.png)
+![ShopNova Shopping Cart](screenshots/shopping-cart.png)
