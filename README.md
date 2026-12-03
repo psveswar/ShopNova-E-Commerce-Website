@@ -50,5 +50,5 @@ ShopNova-E-Commerce-Website/
 │
 └── screenshots/
     ├── homepage.png
-    ├── products.png
-    └── shopping-cart.png
+    ├── product.png
+    └── shopping cart.png
