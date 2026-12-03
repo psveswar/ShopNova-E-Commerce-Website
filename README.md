@@ -1,4 +1,5 @@
 ShopNova – E-Commerce Website:
+
 A modern and responsive e-commerce storefront developed as a Front-End Development project.
 
 About the Project:
@@ -39,6 +40,3 @@ Add your GitHub Pages link here.
 
 Project Type:
 Front-End Development | Personal Portfolio Project
-
----
-Developed by Eswar.
