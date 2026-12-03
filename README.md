@@ -52,3 +52,13 @@ ShopNova-E-Commerce-Website/
     ├── homepage.png
     ├── product.png
     └── shopping cart.png
+
+Screenshots:
+Homepage:
+![ShopNova Homepage](screenshots/homepage.png)
+
+Products Section:
+![ShopNova Products](screenshots/product.png)
+
+Shopping Cart:
+![ShopNova Shopping Cart](screenshots/shoppingcart.png)
