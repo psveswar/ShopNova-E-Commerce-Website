@@ -37,7 +37,7 @@ How to Run:
 4. Explore the ShopNova storefront.
 
 Live Demo:
-Add your GitHub Pages link here.
+https://github.com/psveswar/ShopNova-E-Commerce-Website..git
 
 Project Type:
 Front-End Development | Personal Portfolio Project
